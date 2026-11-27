@@ -1,0 +1,12 @@
+feature,importance
+numeric__log_rating_count,0.3380493319548903
+numeric__discount_percentage,0.2067734542761157
+numeric__discounted_price,0.19411738427834394
+numeric__actual_price,0.1719320605422022
+category__category_Computers&Accessories,0.04627095279684943
+category__category_Home&Kitchen,0.023717259014521642
+category__category_Electronics,0.015201390689101766
+category__category_OfficeProducts,0.003938166447974996
+category__category_Health&PersonalCare,0.0
+category__category_HomeImprovement,0.0
+category__category_MusicalInstruments,0.0

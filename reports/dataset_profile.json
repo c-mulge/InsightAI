@@ -1,0 +1,112 @@
+{
+    "dataset_name": "dataset.csv",
+    "rows": 1465,
+    "columns": 16,
+    "column_names": [
+        "product_id",
+        "product_name",
+        "category",
+        "discounted_price",
+        "actual_price",
+        "discount_percentage",
+        "rating",
+        "rating_count",
+        "about_product",
+        "user_id",
+        "user_name",
+        "review_id",
+        "review_title",
+        "review_content",
+        "img_link",
+        "product_link"
+    ],
+    "missing_values": {
+        "product_id": 0,
+        "product_name": 0,
+        "category": 0,
+        "discounted_price": 0,
+        "actual_price": 0,
+        "discount_percentage": 0,
+        "rating": 1,
+        "rating_count": 2,
+        "about_product": 0,
+        "user_id": 0,
+        "user_name": 0,
+        "review_id": 0,
+        "review_title": 0,
+        "review_content": 0,
+        "img_link": 0,
+        "product_link": 0
+    },
+    "duplicate_rows": 0,
+    "unique_products": 1351,
+    "unique_categories": 211,
+    "repeated_product_ids": 114,
+    "numeric_summary": {
+        "discounted_price": {
+            "count": 1465.0,
+            "mean": 3125.3108737201,
+            "std": 6944.3043944007,
+            "min": 39.0,
+            "25%": 325.0,
+            "50%": 799.0,
+            "75%": 1999.0,
+            "max": 77990.0
+        },
+        "actual_price": {
+            "count": 1465.0,
+            "mean": 5444.9906348123,
+            "std": 10874.8268640242,
+            "min": 39.0,
+            "25%": 800.0,
+            "50%": 1650.0,
+            "75%": 4295.0,
+            "max": 139900.0
+        },
+        "discount_percentage": {
+            "count": 1465.0,
+            "mean": 47.6914675768,
+            "std": 21.6359051809,
+            "min": 0.0,
+            "25%": 32.0,
+            "50%": 50.0,
+            "75%": 63.0,
+            "max": 94.0
+        },
+        "rating": {
+            "count": 1464.0,
+            "mean": 4.0965846995,
+            "std": 0.2916740795,
+            "min": 2.0,
+            "25%": 4.0,
+            "50%": 4.1,
+            "75%": 4.3,
+            "max": 5.0
+        },
+        "rating_count": {
+            "count": 1463.0,
+            "mean": 18295.5413533835,
+            "std": 42753.8649522492,
+            "min": 2.0,
+            "25%": 1186.0,
+            "50%": 5179.0,
+            "75%": 17336.5,
+            "max": 426973.0
+        }
+    },
+    "categorical_summary": {
+        "product_id": 1351,
+        "product_name": 1337,
+        "category": 211,
+        "about_product": 1293,
+        "user_id": 1194,
+        "user_name": 1194,
+        "review_id": 1194,
+        "review_title": 1194,
+        "review_content": 1212,
+        "img_link": 1412,
+        "product_link": 1465
+    },
+    "rating_range_issues": 0,
+    "negative_price_values": 0
+}

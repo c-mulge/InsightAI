@@ -1,0 +1,14 @@
+{
+    "distinct_products_analysed": 1351,
+    "selected_clusters": 2,
+    "silhouette_scores": {
+        "2": 0.502,
+        "3": 0.2525,
+        "4": 0.2469,
+        "5": 0.2446,
+        "6": 0.2631
+    },
+    "products_flagged_for_investigation": 68,
+    "anomaly_percentage": 5.03,
+    "note": "Anomaly flags identify unusual patterns for human investigation. They do not prove that a product record is incorrect."
+}

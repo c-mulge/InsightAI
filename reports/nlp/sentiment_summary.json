@@ -1,0 +1,20 @@
+{
+    "text_records_analysed": 1465,
+    "distinct_products_analysed": 1351,
+    "sentiment_distribution": {
+        "Positive": {
+            "count": 1413,
+            "percentage": 96.45
+        },
+        "Neutral": {
+            "count": 4,
+            "percentage": 0.27
+        },
+        "Negative": {
+            "count": 48,
+            "percentage": 3.28
+        }
+    },
+    "method": "VADER lexicon-based sentiment analysis",
+    "limitation": "Some source fields contain multiple reviews joined together. Each combined text record is analysed as one unit, not as individual customer reviews. Sentiment estimates are not ground-truth labels."
+}

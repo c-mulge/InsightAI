@@ -1,0 +1,86 @@
+{
+    "original_rows": 1465,
+    "cleaned_rows": 1465,
+    "original_columns": 16,
+    "cleaned_columns": 23,
+    "exact_duplicate_rows": 0,
+    "repeated_product_id_rows": 114,
+    "unique_products": 1351,
+    "missing_values": {
+        "product_id": 0,
+        "product_name": 0,
+        "category": 0,
+        "discounted_price": 0,
+        "actual_price": 0,
+        "discount_percentage": 0,
+        "rating": 1,
+        "rating_count": 2,
+        "about_product": 0,
+        "user_id": 0,
+        "user_name": 0,
+        "review_id": 0,
+        "review_title": 0,
+        "review_content": 0,
+        "img_link": 0,
+        "product_link": 0,
+        "price_difference": 0,
+        "calculated_discount_percentage": 0,
+        "category_level_1": 0,
+        "category_level_2": 0,
+        "category_level_3": 8,
+        "product_name_length": 0,
+        "review_content_length": 0
+    },
+    "numeric_summary": {
+        "actual_price": {
+            "count": 1465.0,
+            "mean": 5444.9906348123,
+            "std": 10874.8268640242,
+            "min": 39.0,
+            "25%": 800.0,
+            "50%": 1650.0,
+            "75%": 4295.0,
+            "max": 139900.0
+        },
+        "discounted_price": {
+            "count": 1465.0,
+            "mean": 3125.3108737201,
+            "std": 6944.3043944007,
+            "min": 39.0,
+            "25%": 325.0,
+            "50%": 799.0,
+            "75%": 1999.0,
+            "max": 77990.0
+        },
+        "discount_percentage": {
+            "count": 1465.0,
+            "mean": 47.6914675768,
+            "std": 21.6359051809,
+            "min": 0.0,
+            "25%": 32.0,
+            "50%": 50.0,
+            "75%": 63.0,
+            "max": 94.0
+        },
+        "rating": {
+            "count": 1464.0,
+            "mean": 4.0965846995,
+            "std": 0.2916740795,
+            "min": 2.0,
+            "25%": 4.0,
+            "50%": 4.1,
+            "75%": 4.3,
+            "max": 5.0
+        },
+        "rating_count": {
+            "count": 1463.0,
+            "mean": 18295.5413533835,
+            "std": 42753.8649522492,
+            "min": 2.0,
+            "25%": 1186.0,
+            "50%": 5179.0,
+            "75%": 17336.5,
+            "max": 426973.0
+        }
+    }
+}

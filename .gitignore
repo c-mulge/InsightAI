@@ -1,0 +1,47 @@
+
+# Python environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Local datasets - do not publish without checking licensing
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Test and coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local project exports
+project_structure.txt
+insightai_source.zip
+
+# Row-level analytical outputs
+reports/ml/rating_predictions.csv
+reports/nlp/review_sentiment_records.csv
