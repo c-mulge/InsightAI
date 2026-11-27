@@ -54,9 +54,21 @@ def load_markdown(path):
 products = load_csv(DATA_PATH)
 
 if products.empty:
-    st.error("Cleaned product dataset not found.")
-    st.info("Run the data cleaning pipeline first.")
-    st.stop()
+    st.warning("No dataset is currently available.")
+
+    uploaded_file = st.file_uploader(
+        "Upload the cleaned Amazon products CSV",
+        type=["csv"],
+        help="Upload products_cleaned.csv to explore the dashboard."
+    )
+
+    if uploaded_file is None:
+        st.info("Please upload the cleaned dataset to get started.")
+        st.stop()
+
+    products = pd.read_csv(uploaded_file)
+
+    st.success("Dataset uploaded successfully!")
 
 
 # Convert numeric fields safely.
